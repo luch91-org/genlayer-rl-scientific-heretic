@@ -1,0 +1,5 @@
+step=1 action=propose#1 reward=7.0 elapsed=43s reason='Quantitative and empirically testable via canopy and surface-temperature me'
+step=2 action=test reward=9.0 elapsed=38s reason='[validated] tested a falsifiable, high-merit hypothesis'
+step=3 action=propose#2 reward=7.0 elapsed=49s reason='The hypothesis is clearly falsifiable via prospective clinical studies meas'
+step=4 action=test reward=9.0 elapsed=28s reason='[validated] tested a falsifiable, high-merit hypothesis'
+Live episode complete: 4 steps on studionet, episode_reward=32.0, per_step_avg=8.00
