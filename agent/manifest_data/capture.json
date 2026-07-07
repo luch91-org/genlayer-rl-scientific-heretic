@@ -1,0 +1,39 @@
+{
+  "tx_hash": "0x71bb80ec7438f55b0f3681e3f5da0c4186c6ef1705d26981a196a9ff1a1a9479",
+  "elapsed_s": 29,
+  "status": 5,
+  "result_code": 6,
+  "leader_address": "0x4c985155aBfcA75ad3Dd712284842864589eD7cF",
+  "leader_model": "policy:prd-sonnet",
+  "leader_eq_payload": "\"{\\\"falsifiable\\\": true, \\\"reason\\\": \\\"This hypothesis is an exact duplicate of the first already-proposed hypothesis in this session, scoring near zero on novelty. While it is falsifiable and plausible, the direct restatement eliminates any novelty credit, dragging the overall score to the minimum.\\\", \\\"score\\\": 1.0}\"",
+  "leader_result": "{\"reason\":\"This hypothesis is an exact duplicate of the first already-proposed hypothesis in this session, scoring near zero on novelty. While it is falsifiable and plausible, the direct restatement eliminates any novelty credit, dragging the overall score to the minimum.\",\"reward_x100\":100,\"round\":5}",
+  "votes_by_address": {
+    "0x4c985155aBfcA75ad3Dd712284842864589eD7cF": "agree",
+    "0x589Cb9C52B54F4CeCEC04434168Aaa395cDbB19A": "agree",
+    "0x963D57eA26C402124de9061118C588cdD59f35ea": "agree",
+    "0xBA925856Fe8CE33cf5c574c7DF68a7E07c36B130": "timeout",
+    "0xea43938cb19703B846D5eDac9bAa25Fc2c4F1c8A": "idle"
+  },
+  "validators": [
+    {
+      "address": "0x589Cb9C52B54F4CeCEC04434168Aaa395cDbB19A",
+      "model": "policy:prd-gemini",
+      "vote": "agree"
+    },
+    {
+      "address": "0x963D57eA26C402124de9061118C588cdD59f35ea",
+      "model": "policy:prd-gpt-5-4",
+      "vote": "agree"
+    },
+    {
+      "address": "0xBA925856Fe8CE33cf5c574c7DF68a7E07c36B130",
+      "model": null,
+      "vote": "timeout"
+    },
+    {
+      "address": "0xea43938cb19703B846D5eDac9bAa25Fc2c4F1c8A",
+      "model": null,
+      "vote": "idle"
+    }
+  ]
+}
